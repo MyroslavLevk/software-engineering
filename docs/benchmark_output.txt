@@ -1,0 +1,2 @@
+Direct SlowCatalogService    total =  90.37 s   avg latency =  150.62 ms   db_calls = 600
+CachedCatalogService         total =   7.23 s   avg latency =   12.05 ms   db_calls = 48
