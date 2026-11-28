@@ -1,0 +1,2 @@
+== mutmut results (final run: 7 tests in tests/test_fee_calculator.py) ==
+Total 6 mutants: killed 6, survived 0 -> mutation score 100%

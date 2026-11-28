@@ -1,0 +1,37 @@
+== mutmut results (initial run: 2 old + RED + 3 property tests) ==
+To apply a mutant on disk:
+    mutmut apply <id>
+
+To show a mutant:
+    mutmut show <id>
+
+
+Survived 🙁 (1)
+
+---- baggage/fee_calculator.py (1) ----
+
+1
+
+== mutant 1
+-    FREE_WEIGHT_LIMIT_KG = 23
++    FREE_WEIGHT_LIMIT_KG = 24
+
+== mutant 2
+-    FREE_WEIGHT_LIMIT_KG = 23
++    FREE_WEIGHT_LIMIT_KG = None
+
+== mutant 3
+-    EXCESS_BAGGAGE_FEE = 1500.0  # грн
++    EXCESS_BAGGAGE_FEE = 1501.0  # грн
+
+== mutant 4
+-    EXCESS_BAGGAGE_FEE = 1500.0  # грн
++    EXCESS_BAGGAGE_FEE = None  # грн
+
+== mutant 5
+-        if weight_kg <= self.FREE_WEIGHT_LIMIT_KG:
++        if weight_kg < self.FREE_WEIGHT_LIMIT_KG:
+
+== mutant 6
+-            return 0.0
++            return 1.0
