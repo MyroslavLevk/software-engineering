@@ -1,0 +1,30 @@
+---------
+--- INSERT 200k rows: table WITHOUT secondary index
+INSERT 0 200000
+Time: 3176.374 ms (00:03.176)
+--- INSERT 200k rows: table WITH covering index (status, created_at) INCLUDE (reader_card)
+INSERT 0 200000
+Time: 937.177 ms
+--- for comparison: same copy into the table without index
+INSERT 0 200000
+Time: 203.181 ms
+---------
+--- INSERT 200k rows: table WITHOUT secondary index
+INSERT 0 200000
+Time: 461.484 ms
+--- INSERT 200k rows: table WITH covering index (status, created_at) INCLUDE (reader_card)
+INSERT 0 200000
+Time: 938.763 ms
+--- for comparison: same copy into the table without index
+INSERT 0 200000
+Time: 262.360 ms
+---------
+--- INSERT 200k rows: table WITHOUT secondary index
+INSERT 0 200000
+Time: 454.308 ms
+--- INSERT 200k rows: table WITH covering index (status, created_at) INCLUDE (reader_card)
+INSERT 0 200000
+Time: 933.963 ms
+--- for comparison: same copy into the table without index
+INSERT 0 200000
+Time: 249.377 ms

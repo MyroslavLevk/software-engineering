@@ -1,0 +1,18 @@
+ relname | relpages | reltuples | heap_size | block_size | seq_page_cost | random_page_cost | cpu_tuple_cost 
+---------+----------+-----------+-----------+------------+---------------+------------------+----------------
+ loans   |    45427 |   4999847 | 355 MB    | 8192       | 1             | 4                | 0.01
+(1 row)
+
+  status  |  count  |  pct  
+----------+---------+-------
+ issued   | 1251314 | 25.03
+ lost     | 1250627 | 25.01
+ overdue  | 1248746 | 24.97
+ returned | 1249313 | 24.99
+(4 rows)
+
+ this_year | matching_rows | matching_pct | readers 
+-----------+---------------+--------------+---------
+   1992235 |        497520 |         9.95 |  300001
+(1 row)
+

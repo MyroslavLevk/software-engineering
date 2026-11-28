@@ -1,0 +1,21 @@
+                                                            QUERY PLAN
+----------------------------------------------------------------------------------------------------------------------------------
+ Limit  (cost=161414.85..161414.90 rows=20 width=16) (actual time=778.440..778.443 rows=20 loops=1)
+   Buffers: shared hit=12843 read=32584, temp read=1036 written=2154
+   ->  Sort  (cost=161414.85..162016.77 rows=240769 width=16) (actual time=778.437..778.439 rows=20 loops=1)
+         Sort Key: (count(*)) DESC
+         Sort Method: top-N heapsort  Memory: 26kB
+         Buffers: shared hit=12843 read=32584, temp read=1036 written=2154
+         ->  HashAggregate  (cost=148676.67..155008.07 rows=240769 width=16) (actual time=681.520..759.246 rows=242881 loops=1)
+               Group Key: reader_card
+               Planned Partitions: 4  Batches: 5  Memory Usage: 8241kB  Disk Usage: 11088kB
+               Buffers: shared hit=12843 read=32584, temp read=1036 written=2154
+               ->  Seq Scan on loans  (cost=0.00..120425.89 rows=502236 width=8) (actual time=0.155..534.418 rows=497520 loops=1)
+                     Filter: ((created_at >= '2026-01-01 00:00:00+01'::timestamp with time zone) AND (status = 'returned'::text))
+                     Rows Removed by Filter: 4502480
+                     Buffers: shared hit=12843 read=32584
+ Planning:
+   Buffers: shared hit=50 read=1
+ Planning Time: 6.367 ms
+ Execution Time: 787.350 ms
+(18 rows)
