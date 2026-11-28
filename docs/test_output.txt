@@ -1,0 +1,8 @@
+test_hung_payment_pool_does_not_block_inventory ... ok
+test_all_four_transitions ... ok
+test_same_key_charges_exactly_once ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.123s
+
+OK

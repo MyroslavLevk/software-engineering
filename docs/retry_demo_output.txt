@@ -1,0 +1,12 @@
+--- run 1: service fails first 4 calls ---
+  attempt 1 failed: SeatInventoryService 503; sleeping   59.0 ms (backoff  100.0 ms)
+  attempt 2 failed: SeatInventoryService 503; sleeping   23.2 ms (backoff  200.0 ms)
+  attempt 3 failed: SeatInventoryService 503; sleeping  199.7 ms (backoff  400.0 ms)
+  attempt 4 failed: SeatInventoryService 503; sleeping  702.4 ms (backoff  800.0 ms)
+  -> seat 14A reserved
+--- run 2: service fails first 4 calls ---
+  attempt 1 failed: SeatInventoryService 503; sleeping   15.0 ms (backoff  100.0 ms)
+  attempt 2 failed: SeatInventoryService 503; sleeping   35.8 ms (backoff  200.0 ms)
+  attempt 3 failed: SeatInventoryService 503; sleeping  270.2 ms (backoff  400.0 ms)
+  attempt 4 failed: SeatInventoryService 503; sleeping  338.3 ms (backoff  800.0 ms)
+  -> seat 14A reserved
